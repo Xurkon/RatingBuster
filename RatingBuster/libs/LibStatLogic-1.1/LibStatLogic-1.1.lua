@@ -12616,7 +12616,7 @@ function StatLogic:GetSum(item, table)
 	tip:SetHyperlink(link)
 	debugPrint(link)
 	for i = 2, tip:NumLines() do
-		local text = tip[i]:GetText()
+		local text = tip[i]:GetText() or ""
 
 		-- Trim spaces
 		text = strtrim(text)
